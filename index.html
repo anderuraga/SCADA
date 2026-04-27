@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCADA</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="header-title">SCADA</div>
+    <div style="font-size: 0.8rem; color: var(--accent-green);">● SYSTEM ONLINE - 120 FPS</div>
+</header>
+
+<div class="dashboard-grid">
+    <div class="panel">
+        <div class="panel-header">ROBOT 1 - UR5 <span style="color:var(--accent-green)">● RUNNING</span></div>
+        <div class="robot-container">
+            <div class="robot-viz">
+                <img src="resources/img/ur5.png" alt="UR5 ROBOT">
+            </div>
+            <div class="robot-data">
+                <div class="data-row"><span>Joint J1</span> <span class="val">33.0°</span></div>
+                <div class="data-row"><span>Joint J2</span> <span class="val">26.9°</span></div>
+                <div class="data-row"><span>TCP X</span> <span class="val">-0.858</span></div>
+                <div class="data-row"><span>TCP Y</span> <span class="val">-0.533</span></div>
+            </div>
+        </div>
+        <div class="btn-group">
+            <button>Stop</button>
+            <button>Pause</button>
+            <button>Home</button>
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="panel-header">ROBOT 2 - UR5 <span style="color:var(--accent-green)">● RUNNING</span></div>
+        <div class="robot-container">
+             <div class="robot-viz">
+                <img src="resources/img/ur5.png" alt="UR5 ROBOT">
+            </div>
+            <div class="robot-data">
+                <div class="data-row"><span>Joint J1</span> <span class="val">12.5°</span></div>
+                <div class="data-row"><span>TCP X</span> <span class="val">0.452</span></div>
+            </div>
+        </div>
+        <div class="btn-group">
+            <button>Stop</button><button>Pause</button><button>Home</button>
+        </div>
+    </div>
+
+    <div class="panel" style="grid-column: 3; grid-row: 2;">
+        <div class="panel-header">ROBOT 3 - UR5 <span style="color:var(--accent-green)">● RUNNING</span></div>
+        <div class="robot-container">
+             <div class="robot-viz">
+                <img src="resources/img/ur5.png" alt="UR5 ROBOT">
+            </div>
+            <div class="robot-data">
+                <div class="data-row"><span>Joint J1</span> <span class="val">-45.2°</span></div>
+                <div class="data-row"><span>TCP X</span> <span class="val">-0.120</span></div>
+            </div>
+        </div>
+        <div class="btn-group">
+            <button>Stop</button><button>Pause</button><button>Home</button>
+        </div>
+    </div>
+
+    <div class="panel conveyor-box">
+        <div class="panel-header" style="width: 100%;">CONVEYOR SYSTEM 01</div>
+        <div style="font-size: 2rem; margin-bottom: 20px;">0.45 <span style="font-size: 0.8rem; color:var(--text-dim)">m/s</span></div>
+        <div class="conveyor-animation">
+            <div class="belt-marks"></div>
+            <div class="box"></div>
+        </div>
+        <div style="margin-top: 30px; display: flex; gap: 20px;">
+            <button style="padding: 15px 30px; font-weight: bold;">START</button>
+            <button style="padding: 15px 30px; font-weight: bold;">STOP</button>
+            <button class="btn-emergency" style="padding: 15px 30px;">EMERGENCY STOP</button>
+        </div>
+    </div>
+
+    <div class="panel stats-panel">
+        <div class="panel-header">PRODUCTION STATS</div>
+        <div class="stat-card">
+            <div class="stat-label">Total Parts Produced</div>
+            <div class="stat-value" id="total-parts">4,567</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Efficiency</div>
+            <div style="color: var(--accent-green); font-size: 1.2rem; font-weight: bold;">93.1%</div>
+        </div>
+    </div>
+
+    <div class="sensor-bar">
+        <div class="sensor-node"><div class="status-dot"></div> ALMACÉN 1: 85% (OK)</div>
+        <div class="sensor-node"><div class="status-dot"></div> ALMACÉN 2: 92% (OK)</div>
+        <div class="sensor-node"><div class="status-dot"></div> DEPÓSITO 1: OK</div>
+        <div class="sensor-node"><div class="status-dot"></div> CONVEYOR 1: ACTIVE</div>
+        <div class="sensor-node"><div class="status-dot"></div> CONVEYOR 2: IDLE</div>
+    </div>
+</div>
+
+<script src="js/main.js" ></script>
+
+</body>
+</html>
