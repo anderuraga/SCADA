@@ -172,3 +172,29 @@
         }
         button:hover { background: #444; }
         .btn-emergency { background: var(--accent-red); font-weight: bold; }
+.status-error {
+    color: #ff4444 !important;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.5; }
+}
+
+/* Mejora la visibilidad de los valores que cambian */
+.val {
+    font-family: 'Courier New', monospace; /* Fuente técnica */
+    color: var(--accent-green);
+    transition: all 0.2s ease;
+}
+
+/* Botón de emergencia real */
+.btn-emergency {
+    background-color: #ff0000;
+    color: white;
+    cursor: pointer;
+}
+.btn-emergency:hover {
+    background-color: #b30000;
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+}

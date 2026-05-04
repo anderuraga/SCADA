@@ -15,24 +15,23 @@
 
 <div class="dashboard-grid">
     <div class="panel">
-        <div class="panel-header">ROBOT 1 - UR5 <span style="color:var(--accent-green)">● RUNNING</span></div>
-        <div class="robot-container">
-            <div class="robot-viz">
-                <img src="resources/img/ur5.png" alt="UR5 ROBOT">
-            </div>
-            <div class="robot-data">
-                <div class="data-row"><span>Joint J1</span> <span class="val">33.0°</span></div>
-                <div class="data-row"><span>Joint J2</span> <span class="val">26.9°</span></div>
-                <div class="data-row"><span>TCP X</span> <span class="val">-0.858</span></div>
-                <div class="data-row"><span>TCP Y</span> <span class="val">-0.533</span></div>
-            </div>
+    <div class="panel-header">ROBOT 1 - UR5 <span id="r1-status" style="color:var(--accent-green)">● RUNNING</span></div>
+    <div class="robot-container">
+        <div class="robot-viz">
+            <img src="resources/img/ur5.png" alt="UR5 ROBOT">
         </div>
-        <div class="btn-group">
-            <button>Stop</button>
-            <button>Pause</button>
-            <button>Home</button>
+        <div class="robot-data">
+            <div class="data-row"><span>Joint J1</span> <span class="val" id="r1-j1">0.0°</span></div>
+            <div class="data-row"><span>Joint J2</span> <span class="val" id="r1-j2">0.0°</span></div>
+            <div class="data-row"><span>TCP X</span> <span class="val" id="r1-x">0.000</span></div>
+            <div class="data-row"><span>TCP Y</span> <span class="val" id="r1-y">0.000</span></div>
         </div>
     </div>
+    <div class="btn-group">
+        <button id="btn-stop-1">Stop</button>
+        <button id="btn-home-1">Home</button>
+    </div>
+</div>
 
     <div class="panel">
         <div class="panel-header">ROBOT 2 - UR5 <span style="color:var(--accent-green)">● RUNNING</span></div>
